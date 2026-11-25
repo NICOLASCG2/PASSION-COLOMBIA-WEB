@@ -1,1 +1,3 @@
 com\passioncolombia\servlet\ClienteServlet.class
+com\passioncolombia\config\Conexion.class
+com\passioncolombia\model\Cliente.class
